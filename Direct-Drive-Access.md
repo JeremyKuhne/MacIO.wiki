@@ -1,3 +1,5 @@
+Accessing drives directly is **DANGEROUS**. If you pick the wrong drive you can seriously ruin your day. I haven't done anything special to support this outside of avoiding things that don't play nice (like accessing the Length field on a Stream). I have NOT tested writing back to SCSI cards directly yet. Backing up your cards / files is always recommended. :)
+
 ## Windows
 
 You can open a drive as a file using device syntax. Doing so requires running as administrator. This is useful for looking at SD cards used with SCSI2SD that use the card as a raw storage device.
